@@ -121,7 +121,7 @@ No additional environment variables are required for the admin dashboard.
 - Restrict IP access in MongoDB Atlas to trusted sources.
 
 ## For Support, Contact:
-- 📧 **Email**: `<xoandev163.com>` (e.g., xoandev163@gmail.com)
-- 🌐 **GitHub**: `https://github.com/<NguyenNhatHuynh>`
+- 📧 **Email**: `<abhirishu954.com>` (e.g., abhirishu954@gmail.com)
+- 🌐 **GitHub**: `https://github.com/<abhi-352>`
 
 (Status Project : Done Version 1)
